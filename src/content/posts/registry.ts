@@ -217,6 +217,16 @@ import p_what_happens_if_i_rub_my_eyes_after_lasik from "./what-happens-if-i-rub
 import p_eye_power_vs_cylinder_explained from "./eye-power-vs-cylinder-explained";
 import p_can_i_take_local_train_after_eye_surgery from "./can-i-take-local-train-after-eye-surgery";
 import p_festive_eye_injury_gulal_cracker_what_to_do from "./festive-eye-injury-gulal-cracker-what-to-do";
+import p_colour_blindness_test_treatment from "./colour-blindness-test-treatment";
+import p_ortho_k_lenses_myopia_control from "./ortho-k-lenses-myopia-control";
+import p_dark_mode_astigmatism from "./dark-mode-astigmatism";
+import p_black_spot_on_white_of_eye from "./black-spot-on-white-of-eye";
+import p_blood_in_white_of_eye from "./blood-in-white-of-eye";
+import p_double_vision_causes_when_urgent from "./double-vision-causes-when-urgent";
+import p_eyeball_hurts_causes from "./eyeball-hurts-causes";
+import p_motiyabind_meaning_in_english from "./motiyabind-meaning-in-english";
+import p_contact_lens_side_effects from "./contact-lens-side-effects";
+import p_pterygium_surgery_cost_mumbai from "./pterygium-surgery-cost-mumbai";
 
 const POSTS: Record<string, BlogPost> = {
   "advantages-edof-iol-mumbai": p_advantages_edof_iol_mumbai,
@@ -433,6 +443,16 @@ const POSTS: Record<string, BlogPost> = {
   "eye-power-vs-cylinder-explained": p_eye_power_vs_cylinder_explained,
   "can-i-take-local-train-after-eye-surgery": p_can_i_take_local_train_after_eye_surgery,
   "festive-eye-injury-gulal-cracker-what-to-do": p_festive_eye_injury_gulal_cracker_what_to_do,
+  "colour-blindness-test-treatment": p_colour_blindness_test_treatment,
+  "ortho-k-lenses-myopia-control": p_ortho_k_lenses_myopia_control,
+  "dark-mode-astigmatism": p_dark_mode_astigmatism,
+  "black-spot-on-white-of-eye": p_black_spot_on_white_of_eye,
+  "blood-in-white-of-eye": p_blood_in_white_of_eye,
+  "double-vision-causes-when-urgent": p_double_vision_causes_when_urgent,
+  "eyeball-hurts-causes": p_eyeball_hurts_causes,
+  "motiyabind-meaning-in-english": p_motiyabind_meaning_in_english,
+  "contact-lens-side-effects": p_contact_lens_side_effects,
+  "pterygium-surgery-cost-mumbai": p_pterygium_surgery_cost_mumbai,
 };
 
 export default POSTS;

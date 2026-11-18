@@ -1,0 +1,229 @@
+{
+  "series": "November 2026 competitor-keyword blogs",
+  "clinic": "I-Sight Eye Care, Mumbai",
+  "source": "Keywords for Ojas Eye Hospital.xlsx — keywords Ojas ranks for that eyesurgeonmumbai.com did not yet own",
+  "imageRule": "One image per post. Set BlogPost.image to the slug with no extension. File path is public/images/blog/<slug>.webp. Upload to ImageKit at {NEXT_PUBLIC_IMAGE_CDN_BASE}/blog/<slug>.webp.",
+  "posts": [
+    {
+      "number": 96,
+      "title": "Colour Blindness: Types, Tests, and What Treatment Can and Cannot Do",
+      "slug": "colour-blindness-test-treatment",
+      "liveUrl": "/post/colour-blindness-test-treatment",
+      "date": "2026-11-03",
+      "primaryKeyword": "colour blindness",
+      "secondaryKeywords": [
+        "color blindness treatment",
+        "can colour blindness be cured",
+        "colour blindness glasses",
+        "colour vision deficiency",
+        "deutan color blindness"
+      ],
+      "competitor": {
+        "volume": 22200,
+        "seoDifficulty": 25,
+        "note": "Largest uncovered informational gap in the Ojas keyword file. Cure and glasses variants add another several thousand searches."
+      },
+      "whyThisKeyword": "Parents and job applicants search this before a career medical. The page answers the cure question honestly and books a proper colour-vision test.",
+      "fileName": "public/images/blog/colour-blindness-test-treatment.webp",
+      "altText": "Eye doctor showing a colour vision plate book to a school-age child in a Mumbai clinic",
+      "prompt": "Photorealistic editorial photo of an Indian ophthalmologist in a white coat sitting with a school-age boy and his parent, holding a colour-vision plate book so the pages face the child and are out of focus to the camera, bright modern Mumbai eye clinic, soft daylight, calm and educational mood, no readable numbers or text, 8k."
+    },
+    {
+      "number": 97,
+      "title": "Ortho-K Lenses: Do They Control Myopia, and Who Should Wear Them?",
+      "slug": "ortho-k-lenses-myopia-control",
+      "liveUrl": "/post/ortho-k-lenses-myopia-control",
+      "date": "2026-11-06",
+      "primaryKeyword": "ortho k lenses",
+      "secondaryKeywords": ["ortho k", "orthokeratology", "myopia control lenses"],
+      "competitor": {
+        "volume": 9900,
+        "seoDifficulty": 13,
+        "note": "Ortho-k alone adds about 3,600 more searches. Low difficulty and a direct myopia-control consult."
+      },
+      "whyThisKeyword": "The existing myopia guide never names ortho-k. Parents comparing overnight lenses, atropine, and LASIK land here.",
+      "fileName": "public/images/blog/ortho-k-lenses-myopia-control.webp",
+      "altText": "Rigid ortho-k contact lenses in a case beside a corneal topography scan",
+      "prompt": "Photorealistic clinical still life of a pair of rigid ortho-k contact lenses in a clean case on a clinic tray, a corneal topography monitor softly blurred behind them in cool navy and teal light, precise premium refractive-clinic mood, no readable screen text or brand names, 8k."
+    },
+    {
+      "number": 98,
+      "title": "Why Dark Mode Looks Blurry If You Have Astigmatism",
+      "slug": "dark-mode-astigmatism",
+      "liveUrl": "/post/dark-mode-astigmatism",
+      "date": "2026-11-09",
+      "primaryKeyword": "dark mode astigmatism",
+      "secondaryKeywords": ["astigmatism dark mode", "double vision from astigmatism"],
+      "competitor": {
+        "volume": 9900,
+        "seoDifficulty": 20,
+        "note": "A second variant, astigmatism dark mode, is about 3,600 searches. Almost no clinical pages answer it directly."
+      },
+      "whyThisKeyword": "High-volume night-screen complaint that converts to a refraction and, when suitable, toric laser. Existing astigmatism posts never mention dark mode.",
+      "fileName": "public/images/blog/dark-mode-astigmatism.webp",
+      "altText": "Young adult squinting at a phone in dark mode in a dim Mumbai room",
+      "prompt": "Photorealistic night-time lifestyle photo of a young Indian professional in a dim apartment, phone held at reading distance with a dark screen that shows no readable text, slight frown of visual effort, one warm lamp behind them, city light through the window, intimate and accurate mood, no logos, 8k."
+    },
+    {
+      "number": 99,
+      "title": "Black or Brown Spot on the White of the Eye: What It Usually Is",
+      "slug": "black-spot-on-white-of-eye",
+      "liveUrl": "/post/black-spot-on-white-of-eye",
+      "date": "2026-11-12",
+      "primaryKeyword": "black spot in white of eye",
+      "secondaryKeywords": [
+        "black dot on white part of eye",
+        "brownness in eyes",
+        "brown spot on sclera",
+        "pigmentation on eyeball"
+      ],
+      "competitor": {
+        "volume": 4400,
+        "seoDifficulty": 13,
+        "note": "Brown-spot and pigmentation variants add well over 5,000 more searches. Difficulty on the head term is low."
+      },
+      "whyThisKeyword": "Mirror-check query. Separates a nevus and racial melanosis from pterygium and from a sudden red bleed, and sends the growths to the surgery page.",
+      "fileName": "public/images/blog/black-spot-on-white-of-eye.webp",
+      "altText": "Close-up of an eye with a small flat brown spot on the white, examined in clinic light",
+      "prompt": "Photorealistic macro of a healthy South Asian eye looking slightly to the side, a small flat brown freckle visible on the white of the eye away from the cornea, soft clinical lighting, calm and medical rather than alarming, no redness, no discharge, no readable text, 8k."
+    },
+    {
+      "number": 100,
+      "title": "Blood in the White of the Eye: When It Is Harmless, and When It Is Not",
+      "slug": "blood-in-white-of-eye",
+      "liveUrl": "/post/blood-in-white-of-eye",
+      "date": "2026-11-15",
+      "primaryKeyword": "blood from eyes",
+      "secondaryKeywords": [
+        "subconjunctival hemorrhage",
+        "treatment for subconjunctival hemorrhage",
+        "eyeball bleeding",
+        "bleeding in the eye"
+      ],
+      "competitor": {
+        "volume": 5400,
+        "seoDifficulty": 41,
+        "note": "Bleeding and subconjunctival-treatment variants add roughly another 5,000 searches."
+      },
+      "whyThisKeyword": "Scary but usually benign. A clear same-day versus watch-it answer captures urgent visits without competing with the brown-spot page.",
+      "fileName": "public/images/blog/blood-in-white-of-eye.webp",
+      "altText": "Eye with a painless bright red patch on the white, typical of a subconjunctival haemorrhage",
+      "prompt": "Photorealistic medical close-up of an adult eye with a localised bright red patch on the white of the eye, the cornea clear and the pupil normal, person calm, soft window light, reassuring clinical photography, no trauma, no blood running down the face, no readable text, 8k."
+    },
+    {
+      "number": 101,
+      "title": "Double Vision: Causes, and When It Is Urgent",
+      "slug": "double-vision-causes-when-urgent",
+      "liveUrl": "/post/double-vision-causes-when-urgent",
+      "date": "2026-11-18",
+      "primaryKeyword": "double vision",
+      "secondaryKeywords": [
+        "diplopia double vision",
+        "double vision in one eye",
+        "monocular double vision",
+        "eyesight double vision"
+      ],
+      "competitor": {
+        "volume": 3600,
+        "seoDifficulty": 62,
+        "note": "One-eye and diplopia variants are a few thousand more. Higher difficulty, so the page leads with the cover-one-eye answer."
+      },
+      "whyThisKeyword": "Urgent symptom. The squint-cost page does not answer the first question people ask, which is whether to go in today.",
+      "fileName": "public/images/blog/double-vision-causes-when-urgent.webp",
+      "altText": "Patient covering one eye during a double-vision assessment with an ophthalmologist",
+      "prompt": "Photorealistic clinic scene of an Indian adult covering one eye with a palm while an ophthalmologist watches eye alignment, modern Mumbai exam room, soft daylight, focused and calm rather than frightening, no readable charts or text, 8k."
+    },
+    {
+      "number": 102,
+      "title": "Eyeball Hurts? How to Tell a Scratch, Strain, and an Emergency Apart",
+      "slug": "eyeball-hurts-causes",
+      "liveUrl": "/post/eyeball-hurts-causes",
+      "date": "2026-11-21",
+      "primaryKeyword": "eyeball hurts",
+      "secondaryKeywords": [
+        "eye discomfort",
+        "eye pain left eye",
+        "pain behind eyes",
+        "left eyeball pain"
+      ],
+      "competitor": {
+        "volume": 8100,
+        "seoDifficulty": 27,
+        "note": "Eye discomfort is another 8,100. Pain-behind-the-eye and one-sided pain add a few thousand more."
+      },
+      "whyThisKeyword": "Highest-volume symptom cluster that still converts to a same-day visit. The red-eye emergency post does not own the word pain.",
+      "fileName": "public/images/blog/eyeball-hurts-causes.webp",
+      "altText": "Person with one eye closed in discomfort, sitting in soft indoor light before an eye exam",
+      "prompt": "Photorealistic portrait of an Indian adult in their thirties, one eye gently closed and a hand hovering near the brow without rubbing, soft indoor daylight, empathetic and serious mood, plain background, no tears of blood, no readable text, 8k."
+    },
+    {
+      "number": 103,
+      "title": "Motiyabind in English: Meaning, Symptoms, and When Surgery Helps",
+      "slug": "motiyabind-meaning-in-english",
+      "liveUrl": "/post/motiyabind-meaning-in-english",
+      "date": "2026-11-24",
+      "primaryKeyword": "motiyabind ke lakshan",
+      "secondaryKeywords": [
+        "cataract in hindi",
+        "moti bindu in english",
+        "motiya bind in english",
+        "symptoms of motiyabind",
+        "precautions after motiyabind operation"
+      ],
+      "competitor": {
+        "volume": 2900,
+        "seoDifficulty": 21,
+        "note": "Hindi cataract queries together — cataract in hindi, moti bindu in english, precautions after motiyabind — are roughly 10,000 searches. Existing English cataract posts do not use the Hindi name."
+      },
+      "whyThisKeyword": "Families search the Hindi word and land on thin pages. This one translates motiyabind, separates it from kala motia, and hands off to the cataract surgery guides.",
+      "fileName": "public/images/blog/motiyabind-meaning-in-english.webp",
+      "altText": "Senior Indian patient with night-driving glare, a common early sign of cataract",
+      "prompt": "Photorealistic evening scene of an older Indian adult in the passenger seat of a car, oncoming headlights blooming softly through the windscreen, a concerned but dignified expression, warm street light, the sense of glare without any readable signs or logos, 8k."
+    },
+    {
+      "number": 104,
+      "title": "Side Effects of Contact Lenses, and When to Stop Wearing Them",
+      "slug": "contact-lens-side-effects",
+      "liveUrl": "/post/contact-lens-side-effects",
+      "date": "2026-11-27",
+      "primaryKeyword": "side effects of contact lenses",
+      "secondaryKeywords": [
+        "contact lenses side effects",
+        "side effects of wearing contact lenses",
+        "contact lens use side effects",
+        "side effects of wearing lens"
+      ],
+      "competitor": {
+        "volume": 480,
+        "seoDifficulty": 26,
+        "note": "No single variant is huge. A dozen near-duplicate side-effect and usage queries add up to several thousand, and they sit one step before a LASIK consult."
+      },
+      "whyThisKeyword": "The LASIK-versus-contacts page argues the choice. It does not answer the person who is searching the side effect itself, including coloured wedding lenses.",
+      "fileName": "public/images/blog/contact-lens-side-effects.webp",
+      "altText": "Contact lens case, solution, and a lens on a fingertip in a clean clinic setting",
+      "prompt": "Photorealistic close-up of a soft contact lens balanced on a clean fingertip above an open lens case and a bottle of solution on a white clinic tray, cool clinical light, precise and slightly cautionary mood, no brand labels or readable text, 8k."
+    },
+    {
+      "number": 105,
+      "title": "Pterygium (Surfer’s Eye): Drops, Surgery, and What It Costs in Mumbai",
+      "slug": "pterygium-surgery-cost-mumbai",
+      "liveUrl": "/post/pterygium-surgery-cost-mumbai",
+      "date": "2026-11-30",
+      "primaryKeyword": "pterygium eye surgery cost",
+      "secondaryKeywords": [
+        "surfer's eye surgery cost",
+        "pterygium eye drops",
+        "eye drops for pterygium"
+      ],
+      "competitor": {
+        "volume": 590,
+        "seoDifficulty": 16,
+        "note": "Surfer’s eye surgery cost is another 590 at similar difficulty. Lower volume than the symptom posts, higher surgical intent, and very Mumbai: sun, sea, and dust."
+      },
+      "whyThisKeyword": "Ojas ranks for the cost query with thin commercial pages. A graft-and-price explainer catches people who already know they may need removal.",
+      "fileName": "public/images/blog/pterygium-surgery-cost-mumbai.webp",
+      "altText": "Outdoor worker in sunglasses by the Mumbai sea, the setting where a pterygium often starts",
+      "prompt": "Photorealistic portrait of an Indian outdoor worker in his forties wearing wraparound sunglasses, bright harsh daylight near a seafront with soft Mumbai buildings behind him, a faint fleshy wing at the inner corner of one eye just visible and not graphic, dust and sun in the air, dignified and clinical mood, no logos or readable text, 8k."
+    }
+  ]
+}

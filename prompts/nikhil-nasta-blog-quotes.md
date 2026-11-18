@@ -14,7 +14,7 @@ Edit a sentence here if the wording should change. The live blogs read from this
 
 **How the name is linked:** In the pull quote, and in the byline, **Dr. Nikhil Nasta** links to the about page: [/isight-eye-care-doctors](/isight-eye-care-doctors).
 
-**Count:** 231 blogs, 231 quotes.
+**Count:** 241 blogs, 241 quotes.
 
 ---
 
@@ -1863,6 +1863,86 @@ Edit a sentence here if the wording should change. The live blogs read from this
 `/post/will-i-need-glasses-after-cataract-surgery`
 
 > After cataract surgery, glasses needs depend on the lens, the target and how the eye heals. Tell me which tasks matter most to you. I’ll explain what we can reasonably aim for and where a pair of glasses may still help.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 232. Colour Blindness: Types, Tests, and What Treatment Can and Cannot Do
+
+`/post/colour-blindness-test-treatment`
+
+> Inherited colour blindness is something I explain honestly: we cannot restore the missing cone cells with drops or a filter. I still want children tested, and I take a new colour problem in an adult seriously, because that can be the optic nerve, the macula, or a medicine.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 233. Ortho-K Lenses: Do They Control Myopia, and Who Should Wear Them?
+
+`/post/ortho-k-lenses-myopia-control`
+
+> Ortho-k can slow a child’s rising minus number and give clear days without glasses. I want the fit, the cleaning, and the follow-ups to be real, because a painful red eye in these lenses is a same-day problem. It is not a permanent cure, and it is not LASIK.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 234. Why Dark Mode Looks Blurry If You Have Astigmatism
+
+`/post/dark-mode-astigmatism`
+
+> If your texts look furry only in dark mode, I usually start with the cylinder in your glasses and the tear film, not with a new phone. A sudden blur with flashes or a curtain is a different visit, and that one should not wait.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 235. Black or Brown Spot on the White of the Eye: What It Usually Is
+
+`/post/black-spot-on-white-of-eye`
+
+> A flat brown spot that has not changed for years is often pigment, and I would rather record it on the slit lamp than have you try to scrape it off. Bring a photo if you think it is growing. A fleshy wing onto the cornea is a pterygium, which we measure separately.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 236. Blood in the White of the Eye: When It Is Harmless, and When It Is Not
+
+`/post/blood-in-white-of-eye`
+
+> A painless bright red patch, with normal vision, is usually a surface bruise and fades over a couple of weeks. Please don’t rub it, and don’t stop a blood thinner on your own. Pain, an injury, or blurred sight needs to be seen the same day.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 237. Double Vision: Causes, and When It Is Urgent
+
+`/post/double-vision-causes-when-urgent`
+
+> Cover one eye and tell me whether the second image disappears. If it does, and this started today, I want you seen promptly, especially with a headache or a droopy lid. Ghosting that stays in one eye is often the glasses, the tear film, or a cataract.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 238. Eyeball Hurts? How to Tell a Scratch, Strain, and an Emergency Apart
+
+`/post/eyeball-hurts-causes`
+
+> Tell me whether the pain burns on the surface, aches when you move the eye, or came on with halos and nausea. Those are different problems. A contact lens plus pain means the lens comes out and you come in the same day.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 239. Motiyabind in English: Meaning, Symptoms, and When Surgery Helps
+
+`/post/motiyabind-meaning-in-english`
+
+> Motiyabind is cataract, the cloudy lens. It is not kala motia, which is glaucoma. If glare and a dusty blur are changing how your parent gets around, let’s look at the lens and the nerve on the same visit rather than waiting for the cataract to turn white.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 240. Side Effects of Contact Lenses, and When to Stop Wearing Them
+
+`/post/contact-lens-side-effects`
+
+> Dryness by evening is common. Pain, light sensitivity, and blur in one eye are not. Take the lens out and get that eye checked the same day. Tap water, overnight wear, and a market-stall colour lens are the habits I most want you to drop.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 241. Pterygium (Surfer’s Eye): Drops, Surgery, and What It Costs in Mumbai
+
+`/post/pterygium-surgery-cost-mumbai`
+
+> Drops can quiet a pterygium. They will not remove the tissue growing onto the cornea. If it is blurring your vision or inflaming over and over, I’ll talk you through removal with a graft, the recovery, and what recurrence actually depends on.
 
 · [Dr. Nikhil Nasta](/isight-eye-care-doctors)
 
