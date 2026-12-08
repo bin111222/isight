@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Instagram, Youtube, Linkedin } from "lucide-react";
 import { getImageUrl } from "@/lib/imageUrl";
-import { NAV_LINKS, TREATMENT_LINKS } from "@/lib/sitemap";
+import { NAV_LINKS, TREATMENT_LINKS, CLINIC_LOCATION_LINKS } from "@/lib/sitemap";
 import GooglePreferredSourceButton from "./GooglePreferredSourceButton";
 
 const PHONE = "918692986033";
@@ -61,6 +61,18 @@ export default function Footer() {
               {NAV_LINKS.map(({ href, label }) => (
                 <li key={href}>
                   <Link href={href} className="text-sm text-silver-200/90 hover:text-clinical-300 transition-colors">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="text-white font-display font-semibold mt-7 mb-3 text-sm uppercase tracking-wider text-silver-200/70">
+              Mumbai Clinics
+            </h3>
+            <ul className="space-y-2.5">
+              {CLINIC_LOCATION_LINKS.map(({ href, label }) => (
+                <li key={href}>
+                  <Link href={href} className="text-sm text-clinical-300 hover:text-white transition-colors">
                     {label}
                   </Link>
                 </li>

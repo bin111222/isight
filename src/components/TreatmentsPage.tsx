@@ -11,19 +11,24 @@ import TreatmentCardImage from "@/components/TreatmentCardImage";
 /** Short category tags for treatment cards, aligned with homepage style */
 const SLUG_TO_TAG: Record<string, string> = {
   "lasik-surgery-mumbai": "Refractive",
+  "contoura-vision-mumbai": "Refractive",
+  "smile-eye-surgery-mumbai": "Refractive",
+  "icl-surgery-mumbai": "Refractive",
   "cataract-surgery-mumbai": "Surgery",
+  "robotic-cataract-surgery-mumbai": "Robotic Laser",
   "trifocal-iol-surgery-mumbai": "Surgery",
   "multifocal-iol-surgery-mumbai": "Surgery",
   "edof-iol-surgery-mumbai": "Surgery",
-  "icl-surgery-mumbai": "Refractive",
   "glaucoma-treatment-mumbai": "Medical & Surgical",
   "dry-eye-treatment-mumbai": "Medical",
   "retinal-surgery-mumbai": "Surgery",
   "retinal-injections-mumbai": "Medical",
+  "keratoconus-treatment-mumbai": "Cornea",
   "corneal-transplant-surgery-mumbai": "Surgery",
   "pediatric-eye-care-mumbai": "Pediatric",
   "squint-correction-surgery-mumbai": "Surgery",
   "oculoplastic-surgery-botox-mumbai": "Aesthetic",
+  "blepharoplasty-mumbai": "Aesthetic",
   "skin-type-ocular-aesthetics-mumbai": "Aesthetic",
 };
 

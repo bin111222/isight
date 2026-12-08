@@ -2,80 +2,102 @@ import type { PageContent } from "@/types/content";
 import { WHY_CHOOSE } from "./constants";
 
 export const iclSurgeryMumbai: PageContent = {
-  title: "ICL Surgery in Mumbai (Phakic IOL for High Myopia)",
-  description: "Implantable Collamer Lens (ICL) surgery. Reversible, UV protection. For those not suitable for LASIK.",
-  subtitle: "Permanent contact lenses you never have to remove, giving clarity that stays with you.",
+  title: "ICL Surgery in Mumbai – EVO Implantable Collamer Lens for High Power",
+  description:
+    "EVO ICL (Implantable Collamer Lens) surgery in Mumbai by Dr. Nikhil Nasta at iSight Eye Care (Khar West & Dadar). Reversible, corneal-sparing vision correction for high power & thin corneas.",
+  subtitle:
+    "Crisp, HD, glasses-free vision without removing a single micron of corneal tissue — the gold standard for high prescriptions and thin corneas.",
   sections: [
     {
-      heading: "ICL (Implantable Contact Lens) Surgery",
-      body:
-        "ICL (Implantable Collamer Lens) surgery involves placing a specialized lens inside the eye to correct vision problems. Unlike LASIK, which reshapes the cornea, ICL adds a new lens while preserving the eye's natural structure.",
+      heading: "What Is EVO ICL (Implantable Collamer Lens) Surgery?",
+      body: "ICL (Implantable Collamer Lens) surgery is an advanced, US-FDA-approved refractive procedure designed for patients who want freedom from thick glasses or contact lenses but are not ideal candidates for laser procedures like [LASIK](/lasik-surgery-mumbai) or [SMILE](/smile-eye-surgery-mumbai). Unlike laser surgery, which reshapes the cornea by removing tissue, an EVO ICL is a soft, microscopic, biocompatible Collamer lens gently placed inside the eye behind the iris and in front of your natural lens.\n\nBecause the cornea remains 100% untouched, EVO ICL delivers exceptional high-definition night vision, built-in UV protection, zero laser-induced dry eye, and complete reversibility — the lens can be removed or upgraded in the future if your visual needs ever change.",
     },
     {
-      heading: "Ideal Candidates for ICL",
+      heading: "EVO ICL vs. LASIK vs. SMILE: When Is ICL Better?",
+      body: "Dr. Nikhil Nasta evaluates your corneal thickness, anterior chamber depth, and refractive power to determine whether ICL or laser vision correction gives you the safest long-term result:",
+      table: {
+        headers: ["Feature", "EVO ICL Lens Implant", "Contoura LASIK", "SMILE Eye Surgery"],
+        rows: [
+          ["Corneal Tissue Removed", "None (100% cornea-sparing)", "Yes (excimer ablation)", "Yes (lenticule extraction)"],
+          ["Prescription Range", "-3.00D to -20.00D (+ Toric cylinder up to 6D)", "Up to -8.00D myopia", "Up to -10.00D myopia"],
+          ["Thin or Borderline Corneas", "Ideal (Gold Standard)", "Not recommended", "Limited by thickness"],
+          ["Reversibility", "Yes (removable/upgradable)", "Permanent corneal change", "Permanent corneal change"],
+          ["Dry Eye Risk", "Minimal / None", "Temporary mild dryness", "Low"],
+          ["Typical Mumbai Cost (Both Eyes)", "₹1,60,000 – ₹2,80,000", "₹95,000 – ₹1,50,000", "₹90,000 – ₹1,40,000"],
+        ],
+      },
+    },
+    {
+      heading: "Who Is an Ideal Candidate for ICL Surgery in Mumbai?",
+      body: "You may be an excellent candidate for EVO ICL or Toric EVO ICL at iSight Eye Care if you fit the following criteria:",
       list: [
-        "High myopia (nearsightedness) patients",
-        "High hyperopia (farsightedness) patients",
-        "Patients with thin corneas",
-        "Those unsuitable for LASIK",
-        "Adults aged 18-45",
-        "Patients with stable vision",
-        "Those seeking reversible vision correction",
+        "Age 21 to 45 years with a stable spectacle prescription for at least 12 months",
+        "High myopia (-6.00D to -20.00D), moderate myopia with thin corneas, or significant astigmatism (corrected with Toric EVO ICL)",
+        "Previously told you are 'not fit for LASIK' due to thin corneas, high prescription, or chronic dry eyes",
+        "Adequate Anterior Chamber Depth (ACD ≥ 2.8 mm) and healthy corneal endothelial cell count confirmed on pre-op scans",
+        "No active ocular inflammation, uncontrolled glaucoma, or visually significant cataract",
       ],
     },
     {
-      heading: "Advanced Technology",
+      heading: "Specialized Pre-ICL Measurements & Custom Lens Sizing",
+      body: "The precision of an ICL outcome relies heavily on custom vault sizing — choosing the exact millimetre lens length for your eye's internal anatomy. At our [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar) centres, your pre-ICL evaluation includes:",
       list: [
-        "Latest surgical microscopes",
-        "Advanced measuring instruments",
-        "Modern operation theaters",
-        "Precision surgical tools",
-        "State-of-the-art imaging systems",
-        "Sirius Tech",
+        "Anterior Segment OCT / Pentacam Tomography — measures exact Anterior Chamber Depth (ACD) and white-to-white (WTW) sulcus dimensions",
+        "Specular Microscopy — documents healthy corneal endothelial cell density",
+        "Cycloplegic & Manifest Refraction — locks in your precise spherical and Toric cylindrical axis",
+        "Dilated Peripheral Retinal Exam — critical in high-myopia eyes to identify and prophylactically treat any retinal weak spots before surgery",
       ],
     },
     {
-      heading: "Advantages of ICL Surgery",
-      list: [
-        "Treatment of very high prescriptions",
-        "UV protection built into the lens",
-        "Reversible procedure",
-        "Minimal dry eye",
-        "Quick visual recovery",
-        "Excellent night vision",
-        "Natural-feeling vision",
-        "No corneal tissue removal",
-      ],
+      heading: "The 15-Minute EVO ICL Procedure & Recovery",
+      body: "Modern EVO Visian ICL features a microscopic central port (AquaPORT) that allows natural eye fluid to flow freely — eliminating the need for a pre-operative peripheral laser iridotomy (PI) in most cases.\n\n1. Painless topical anesthetic eye drops are administered.\n2. Through a self-sealing 2.8–3.0 mm micro-opening, the folded Collamer lens is gently inserted and positioned behind the iris.\n3. The lens unfolds smoothly in seconds; no stitches are required.\n4. You rest briefly, have your eye pressure checked, and go home the same day.\n\nMost patients experience a dramatic 'wow' moment of crisp vision within 24 hours, return to desk work in 2–3 days, and complete eye-drop recovery over 2–3 weeks.",
     },
     {
-      heading: "The ICL Process",
-      body:
-        "Pre-Surgery Assessment: Detailed eye examination, corneal topography, vision evaluation, eye measurements, customized lens selection, treatment counseling, white-to-white measurements.\n\nDuring Surgery: Quick 15-30 minute procedure, topical anesthesia, micro-incision technique, precise lens placement, no sutures required.\n\nPost-Surgery Care: Same-day discharge, regular follow-up visits, progress monitoring, vision assessment, long-term care planning.",
+      heading: "ICL Surgery Cost in Mumbai (Spherical vs. Toric EVO ICL)",
+      body: "Because each EVO ICL is Swiss/US-precision engineered (STAAR Surgical) and custom-ordered to your exact power and axis, cost depends on whether you need a Spherical or Toric lens:",
+      table: {
+        headers: ["ICL Lens Option", "Best For", "Estimated Cost (Per Eye)", "Estimated Cost (Both Eyes)"],
+        rows: [
+          ["Spherical EVO ICL (STAAR)", "High myopia without significant cylinder", "₹80,000 – ₹1,15,000", "₹1,60,000 – ₹2,30,000"],
+          ["Toric EVO ICL (STAAR)", "High myopia + cylindrical astigmatism", "₹1,05,000 – ₹1,45,000", "₹2,10,000 – ₹2,90,000"],
+          ["Indian Phakic IOL (IPCL)", "Budget-conscious high-power correction", "₹55,000 – ₹80,000", "₹1,10,000 – ₹1,60,000"],
+        ],
+      },
     },
     {
-      heading: "Recovery",
-      list: [
-        "Vision improvement within hours",
-        "Minimal discomfort during recovery",
-        "Return to work within 1-2 days",
-        "Complete healing within 1 week",
-        "Stable, clear vision",
-        "Long-lasting results",
-        "High satisfaction rates",
-      ],
+      heading: "Why Choose Dr. Nikhil Nasta for ICL Surgery in Mumbai?",
+      body: "Intraocular phakic lens implantation demands experienced anterior-segment microsurgical hands. Dr. Nikhil Nasta brings over 20 years of intraocular surgical expertise, NABH-accredited modular OTs in Khar West and Dadar East, and transparent package pricing with zero-cost EMI options. Read our full [ICL Surgery Cost in Mumbai Guide](/post/icl-surgery-cost-mumbai) or [book your ICL sizing evaluation](/consult).",
+      list: WHY_CHOOSE,
     },
-    { heading: "Why Choose I-Sight Eye Care?", list: WHY_CHOOSE },
   ],
   faqs: [
-    { q: "Who is ideal for ICL instead of LASIK?", a: "People with high myopia/astigmatism, thin or irregular corneas, or dry eye who want quick recovery and crisp optics without corneal reshaping." },
-    { q: "Is the ICL visible or felt?", a: "No. The lens sits behind the iris and in front of your natural lens-undetectable to others and not felt by you." },
-    { q: "Is ICL reversible?", a: "Yes. The lens can be removed or exchanged if future needs change (e.g., cataract surgery later in life)." },
-    { q: "Can ICL correct astigmatism?", a: "Yes-Toric ICL models correct significant astigmatism alongside myopia for sharper vision." },
-    { q: "How long does the procedure and recovery take?", a: "Surgery takes ~15–20 minutes per eye. Most patients see well within 24–48 hours with minimal activity restrictions." },
-    { q: "Is ICL safe for dry-eye patients?", a: "Often yes. Because the cornea isn't ablated, ICL tends to be friendlier for people prone to dry eye." },
-    { q: "What tests are required before ICL?", a: "We measure anterior chamber depth, white-to-white, corneal health, pupil size and calculate lens size/power precisely." },
-    { q: "Will I need glasses after ICL?", a: "Most daily activities are glasses-free. Tiny residual power, if present, can be corrected with light specs or a touch-up plan." },
-    { q: "What are potential side effects?", a: "Early halos/glare, temporary pressure rise, or inflammation are monitored and managed; regular follow-ups keep the eye safe long-term." },
-    { q: "Why I Sight Eye Care for ICL?", a: "Accurate sizing protocols, toric planning, and careful postoperative monitoring at Khar & Dadar ensure crisp visual outcomes." },
+    {
+      q: "What is the cost of ICL surgery in Mumbai?",
+      a: "EVO ICL surgery in Mumbai typically costs ₹80,000 to ₹1,45,000 per eye (₹1.6 Lakh to ₹2.9 Lakh for both eyes), depending on whether you require a Spherical or custom Toric EVO ICL lens.",
+    },
+    {
+      q: "How long does an ICL lens last inside the eye?",
+      a: "An EVO ICL is designed to remain safely inside your eye for decades — essentially permanently — without degrading, while remaining completely removable or replaceable if ever needed.",
+    },
+    {
+      q: "Can people see the ICL lens in my eye?",
+      a: "No. The lens sits behind the coloured iris, making it completely invisible to both you and everyone looking at your eyes.",
+    },
+    {
+      q: "Is ICL surgery safe for thin corneas and high myopia (-10D to -18D)?",
+      a: "Yes. Because ICL does not thin or ablate the cornea, it is widely considered the gold standard for high myopia and thin corneas that cannot safely undergo LASIK.",
+    },
+    {
+      q: "Does ICL surgery hurt, and how fast is recovery?",
+      a: "The procedure is painless under numbing drops and takes about 15 minutes per eye. Most patients notice sharp vision the very next morning and return to normal desk work within 2–3 days.",
+    },
+    {
+      q: "Can I get cataract surgery later in life if I have an ICL?",
+      a: "Yes. If you develop a natural cataract decades later, the ICL is simply removed during standard cataract surgery and replaced with a regular IOL.",
+    },
+    {
+      q: "Is ICL covered by health insurance in India?",
+      a: "Under IRDAI guidelines, several Mediclaim policies provide coverage when refractive error is +/-7.5 dioptres or higher. Our TPA desk helps verify your policy terms before booking.",
+    },
   ],
 };

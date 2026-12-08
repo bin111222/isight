@@ -2,83 +2,68 @@ import type { PageContent } from "@/types/content";
 import { WHY_CHOOSE } from "./constants";
 
 export const multifocalIolSurgeryMumbai: PageContent = {
-  title: "Multifocal IOL Surgery in Mumbai – Clear Vision at All Distances",
-  description: "Premium multifocal IOL implants. Distance, intermediate, near. Dr. Nikhil Nasta.",
-  subtitle: "From reading glasses to road signs, see it all clearly with a single upgrade.",
+  title: "Multifocal IOL Surgery in Mumbai – Clear Distance & Near Vision",
+  description:
+    "Multifocal IOL cataract surgery in Mumbai by Dr. Nikhil Nasta at NABH-accredited iSight Eye Care (Khar West & Dadar). Reduce spectacle dependence for distance & reading.",
+  subtitle:
+    "Dual-range intraocular lens technology designed to restore clear distance and reading vision in one stitchless cataract procedure.",
   sections: [
     {
-      heading: "Advanced Multifocal IOL (Intraocular Lens) Implants",
-      body:
-        "At I-Sight Eye Care and Surgery, we offer premium multifocal intraocular lens implants using the latest technology. Our experienced surgeons help patients achieve freedom from glasses for both distance and near vision after cataract surgery.",
+      heading: "What Is a Multifocal IOL (Intraocular Lens)?",
+      body: "A **Multifocal IOL** is an advanced artificial lens implanted during [cataract surgery](/cataract-surgery-mumbai) that features multiple optical focus zones built directly into the lens. Unlike a standard monofocal lens that focuses at only one distance, a Multifocal IOL allows your eye to focus clearly on both **distant objects** (TV, faces, street signs) and **near objects** (books, newspapers, mobile phones) — dramatically reducing or eliminating the daily hassle of switching reading glasses.\n\nAt iSight Eye Care & Surgery in [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar), Mumbai, Dr. Nikhil Nasta guides every patient honestly across the full spectrum of Monofocal, Multifocal, [EDOF](/edof-iol-surgery-mumbai), and [Trifocal IOLs](/trifocal-iol-surgery-mumbai) so your lens matches your exact lifestyle and budget.",
     },
     {
-      heading: "Understanding Multifocal IOLs",
+      heading: "Multifocal vs. Monofocal vs. Trifocal IOLs in Mumbai",
+      table: {
+        headers: ["Lens Type", "Best Visual Distances", "Spectacle Independence", "Typical Mumbai Cost (Per Eye)"],
+        rows: [
+          ["Monofocal IOL", "Distance only", "Reading & computer glasses needed", "₹25,000 – ₹55,000"],
+          ["Multifocal IOL", "Distance + Near reading", "High (80–85% daily tasks glasses-free)", "₹65,000 – ₹1,15,000"],
+          ["[EDOF IOL](/edof-iol-surgery-mumbai)", "Distance + Intermediate (laptop)", "High for far & screens; minimal night halos", "₹75,000 – ₹1,30,000"],
+          ["[Trifocal IOL](/trifocal-iol-surgery-mumbai)", "Distance + Intermediate + Near", "Highest (85–90%+ tasks glasses-free)", "₹95,000 – ₹1,55,000"],
+        ],
+      },
+    },
+    {
+      heading: "Ideal Candidates & Pre-Operative Screening",
+      body: "To ensure crisp visual satisfaction with a Multifocal or Multifocal-Toric IOL, Dr. Nikhil Nasta conducts thorough pre-op screening:",
       list: [
-        "Distance vision (driving, watching TV)",
-        "Intermediate vision (computer work)",
-        "Near vision (reading, mobile phones)",
-        "Reduced dependence on glasses",
-        "Enhanced quality of life",
+        "Patients wanting strong reading and distance independence at a value-focused premium price point",
+        "Healthy macula and optic nerve verified via Macular OCT (no significant diabetic retinopathy, AMD, or advanced glaucoma)",
+        "Astigmatism quantified on corneal topography — eyes with >0.75D cylinder receive a **Multifocal Toric IOL**",
+        "Willingness to allow 4–12 weeks of natural brain adaptation (neuro-adaptation) to mild night-time rings around bright lights",
       ],
     },
     {
-      heading: "Comprehensive Treatment Options",
-      body:
-        "Bifocal IOLs: Clear vision at two focal points, excellent for distance and reading, high patient satisfaction, proven track record.\n\nTrifocal IOLs: Three distinct focal points, superior intermediate vision, enhanced range of vision, latest technology.\n\nExtended Depth of Focus (EDOF) IOLs: Continuous range of vision, natural vision quality, reduced glare and halos, excellent night vision, may still need glasses for very fine print; almost zero dependency for day-to-day use.",
+      heading: "Procedure, Recovery & Mediclaim Coverage",
+      body: "The Multifocal IOL is folded and gently implanted through a 2.2 mm self-sealing micro-incision during a painless 15-minute daycare Phacoemulsification or [Robotic FLACS](/robotic-cataract-surgery-mumbai) procedure. Most patients read comfortably within days, with binocular clarity peaking once both eyes are completed.\n\nIn Mumbai, Multifocal IOL cataract packages typically range from **₹65,000 to ₹1,15,000 per eye**. Cashless Mediclaim / TPA policies cover the base cataract procedure up to your policy limit, and you only pay the lens upgrade difference. Read our detailed [Monofocal vs. Multifocal IOL Comparison](/post/monofocal-vs-multifocal-iol) or [book a consultation](/consult).",
     },
     {
-      heading: "Benefits of Multifocal IOLs",
-      list: [
-        "Bare minimum dependency on glasses",
-        "Clear vision at all distances",
-        "High-quality night vision",
-        "Natural-feeling sight",
-        "Long-lasting results",
-        "Improved lifestyle",
-        "Spectacle independence",
-      ],
+      heading: "Why Choose Dr. Nikhil Nasta for Multifocal IOL Surgery?",
+      body: "Unbiased lens counselling, micron-precision IOL Master biometry, NABH-accredited modular OTs, and 20+ years of cataract surgical excellence in [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar).",
+      list: WHY_CHOOSE,
     },
-    {
-      heading: "Advanced Diagnostic Technology",
-      list: [
-        "Latest biometry equipment",
-        "Advanced surgical microscopes",
-        "Precision instruments",
-        "Modern operation theaters",
-        "State-of-the-art diagnostics",
-        "Zeiss Microscope with Omniglow viewing system",
-        "MICS – Micro-incision Cataract Surgery",
-        "Modern Modular OT with AQI Monitoring",
-      ],
-    },
-    {
-      heading: "The Treatment Process",
-      body:
-        "Pre-Surgery Assessment: Detailed eye examination, advanced measurements, lifestyle discussion, IOL selection, treatment planning, patient counseling.\n\nDuring Surgery: No-stitch procedure, topical anesthesia, MICS, precise lens placement, expert handling, quick recovery.\n\nPost-Surgery Care: Regular follow-up visits, vision monitoring, activity guidelines, recovery tracking, long-term care, aberrometry when required.",
-    },
-    {
-      heading: "Recovery Guidelines",
-      list: [
-        "Vision improvement within 24 hours",
-        "Minimal discomfort during recovery",
-        "Return to daily activities within 2-3 days",
-        "Complete adaptation in 3-4 weeks",
-        "Long-lasting results",
-        "High satisfaction rates",
-      ],
-    },
-    { heading: "Why Choose I-Sight Eye Care?", list: WHY_CHOOSE },
   ],
   faqs: [
-    { q: "What is a Multifocal IOL?", a: "A Multifocal IOL (intraocular lens) is a premium lens implant used during cataract surgery that provides clear vision for near, intermediate, and distance." },
-    { q: "Who is a good candidate for Multifocal IOL surgery?", a: "People undergoing cataract surgery who want to reduce dependency on glasses for both reading and distance tasks." },
-    { q: "What are the benefits of Multifocal IOLs?", a: "They correct vision at multiple distances, reduce or eliminate the need for glasses, and improve quality of life." },
-    { q: "Are there side effects with Multifocal IOLs?", a: "Some patients may notice halos or glare at night, but these usually adapt over time." },
-    { q: "How long does Multifocal IOL surgery take?", a: "It takes about 20–30 minutes, performed as a day-care procedure." },
-    { q: "How long do Multifocal IOLs last?", a: "They are permanent implants designed to last a lifetime." },
-    { q: "Is the surgery painful?", a: "No, the procedure is painless and done under topical or local anesthesia." },
-    { q: "How soon can I return to normal activities?", a: "Most patients resume daily activities within 1–2 days. Complete recovery takes 3–4 weeks." },
-    { q: "What is the cost of Multifocal IOL surgery in Mumbai?", a: "The cost depends on the type of premium lens but typically ranges from ₹60,000–₹1,20,000 per eye." },
-    { q: "Why choose Dr. Nikhil Nasta?", a: "Expert in premium IOL cataract surgery with advanced equipment and personalized care at Khar & Dadar clinics." },
+    {
+      q: "What is the price of a Multifocal IOL in Mumbai?",
+      a: "Multifocal IOL cataract surgery packages in Mumbai generally range from ₹65,000 to ₹1,15,000 per eye depending on the lens manufacturer (Indian vs. imported US-FDA/CE brands) and whether Toric astigmatism correction is needed.",
+    },
+    {
+      q: "What is the difference between a Multifocal and a Trifocal IOL?",
+      a: "Traditional bifocal/multifocal IOLs prioritize distance and near reading, whereas Trifocal IOLs add a dedicated third focal point specifically for intermediate laptop/computer distance.",
+    },
+    {
+      q: "How long does it take to adjust to a Multifocal lens?",
+      a: "Most patients see clearly within 24–48 hours, while full neuro-adaptation — where the brain seamlessly switches between distance and near and tunes out mild night glare — takes 4 to 12 weeks.",
+    },
+    {
+      q: "Can Multifocal IOLs correct astigmatism (cylindrical power)?",
+      a: "Yes. Multifocal Toric IOLs correct both cataracts and corneal astigmatism simultaneously for sharp, glasses-free clarity.",
+    },
+    {
+      q: "Is Multifocal IOL cataract surgery covered by Mediclaim?",
+      a: "Yes — your health insurance covers the base cataract surgery up to your policy's cataract sub-limit, and you pay the upgrade differential for the Multifocal lens.",
+    },
   ],
 };

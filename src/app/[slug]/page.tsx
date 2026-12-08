@@ -8,9 +8,11 @@ import TreatmentsPage from "@/components/TreatmentsPage";
 import DoctorsPage from "@/components/DoctorsPage";
 import AwardsPage from "@/components/AwardsPage";
 import ConsultPage from "@/components/ConsultPage";
+import ClinicLocationPage from "@/components/ClinicLocationPage";
 import BookAppointmentCTA from "@/components/BookAppointmentCTA";
 import BlogPage from "@/components/BlogPage";
 import { clampTitleTag } from "@/lib/seoTitle";
+import { KHAR_CLINIC_JSON_LD, DADAR_CLINIC_JSON_LD } from "@/lib/physicianJsonLd";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -69,48 +71,20 @@ export default async function SlugPage({ params }: Props) {
     return <DoctorsPage />;
   }
 
+  if (slug === "eye-clinic-khar-west" || slug === "eye-clinic-dadar") {
+    return <ClinicLocationPage slug={slug} />;
+  }
+
   if (slug === "consult") {
-    const consultJsonLd = {
-      "@context": "https://schema.org",
-      "@type": ["MedicalClinic", "LocalBusiness"],
-      name: "iSight Eye Care & Surgery",
-      url: `${SITE_URL}/consult`,
-      telephone: "+918692986033",
-      image: `${SITE_URL}/og-image.webp`,
-      priceRange: "₹₹",
-      medicalSpecialty: "Ophthalmology",
-      address: [
-        {
-          "@type": "PostalAddress",
-          streetAddress: "Sapphire, 402, Swami Vivekanand Rd, Khar West",
-          addressLocality: "Mumbai",
-          addressRegion: "Maharashtra",
-          postalCode: "400052",
-          addressCountry: "IN",
-        },
-        {
-          "@type": "PostalAddress",
-          streetAddress: "Earth Galaxy, 102, Dr Babasaheb Ambedkar Rd, Dadar East",
-          addressLocality: "Mumbai",
-          addressRegion: "Maharashtra",
-          postalCode: "400014",
-          addressCountry: "IN",
-        },
-      ],
-      openingHoursSpecification: [
-        {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          opens: "09:00",
-          closes: "19:00",
-        },
-      ],
-    };
     return (
       <>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(consultJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(KHAR_CLINIC_JSON_LD) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(DADAR_CLINIC_JSON_LD) }}
         />
         <ConsultPage />
       </>

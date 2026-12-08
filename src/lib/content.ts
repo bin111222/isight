@@ -53,13 +53,25 @@ export function getPageContent(slug: string): PageContent | null {
     "isight-eye-care-doctors": {
       title: "Dr Nikhil Nasta | Eye Surgeon Mumbai | iSight Eye Care & Surgery",
       description:
-        "Dr Nikhil Nasta—MBBS, MS (Ophthalmology), DNB—is an award-winning eye surgeon and founder of iSight Eye Care & Surgery, Mumbai (Khar & Dadar). LASIK, cataract, retina, glaucoma, dry eye, pediatric eye care.",
+        "Dr Nikhil Nasta—MBBS Gold Medalist, MS (Ophthalmology), DNB, ICO (Cambridge, UK)—is an award-winning eye surgeon with 20+ years experience at iSight Eye Care & Surgery, Khar West & Dadar East, Mumbai.",
       sections: [
         {
           heading: "About Dr Nikhil Nasta",
-          body: "Dr Nikhil Nasta (also written Dr. Nikhil Nasta), MBBS, MS (Ophthalmology), and DNB, is a consultant eye surgeon in Mumbai and the founder of iSight Eye Care & Surgery. He leads NABH-accredited centres in Khar West and Dadar West, offering cataract surgery with premium intraocular lenses, Contoura LASIK and refractive vision correction, retinal surgery and injections, medical and surgical glaucoma care, advanced dry eye treatment, pediatric ophthalmology, squint surgery, and oculoplastic procedures. With over 15 years of experience and recognition including the Ophthall Hall of Vision award, Dr Nasta focuses on evidence-based, patient-first ophthalmology using modern phacoemulsification, laser, and diagnostic platforms.",
+          body: "Dr Nikhil Nasta (also written Dr. Nikhil Nasta), MBBS (Gold Medalist), MS (Ophthalmology), DNB, and ICO (Cambridge, UK), is a senior consultant eye surgeon in Mumbai and the founder of iSight Eye Care & Surgery. He leads NABH-accredited centres in Khar West and Dadar East, offering cataract surgery with premium intraocular lenses, Contoura Vision LASIK, SMILE, EVO ICL, retinal surgery and injections, fellowship-trained glaucoma care, advanced dry eye IPL treatment, keratoconus C3R, pediatric ophthalmology, squint surgery, and oculoplastic procedures. With over 20 years of experience, Aravind Eye Hospital fellowships, former BOA Secretary leadership, and recognition including the Ophthall Hall of Vision award, Dr Nasta focuses on evidence-based, patient-first ophthalmology.",
         },
       ],
+    },
+    "eye-clinic-khar-west": {
+      title: "Eye Hospital & Specialist in Khar West & Bandra | iSight Eye Care",
+      description:
+        "Visit iSight Eye Care & Surgery in Khar West, Mumbai (Sapphire Bldg, S.V. Road — 5 mins from Bandra West). Led by Dr. Nikhil Nasta: Contoura LASIK, cataract surgery, ICL, dry eye IPL & retina.",
+      sections: [],
+    },
+    "eye-clinic-dadar": {
+      title: "Eye Hospital & Specialist in Dadar East, Mumbai | iSight Eye Care",
+      description:
+        "Visit iSight Eye Care & Surgery in Dadar East, Mumbai (Earth Galaxy, Dr. B.A. Road, Opp. Dadar Parsi Gymkhana). Led by Dr. Nikhil Nasta: cataract surgery, LASIK, glaucoma, retina & pediatric care.",
+      sections: [],
     },
     "awards-eye-surgeon-mumbai": {
       title: "Awards & Recognition | Eye Surgeon Mumbai | iSight",

@@ -2,96 +2,97 @@ import type { PageContent } from "@/types/content";
 import { WHY_CHOOSE } from "./constants";
 
 export const dryEyeTreatmentMumbai: PageContent = {
-  title: "Dry Eye Treatment in Mumbai – Relief for Irritated, Tired Eyes",
-  description: "Comprehensive dry eye evaluation and treatment. IPL, Forma RF, Lumecca. Dr. Nikhil Nasta.",
-  subtitle: "Turning desert-dry eyes into refreshed, hydrated vision that actually feels good.",
+  title: "Dry Eye Treatment in Mumbai – IPL Therapy, Meibography & Tear Care",
+  description:
+    "Advanced dry eye clinic in Mumbai by Dr. Nikhil Nasta at iSight Eye Care (Khar West & Dadar). Root-cause MGD diagnostics, Intense Pulsed Light (IPL), thermal gland expression & customized relief.",
+  subtitle:
+    "Go beyond temporary lubricating drops — diagnose and treat the root cause of burning, gritty, tired eyes in Mumbai's screen-heavy, AC & high-AQI climate.",
   sections: [
     {
-      heading: "Advanced Dry Eye Therapy",
-      body:
-        "At I-Sight Eye Care and Surgery, we offer comprehensive dry eye treatment using the latest therapeutic approaches. Our expert team provides personalized care plans to manage symptoms effectively and improve your quality of life.",
+      heading: "Why Eye Drops Alone Fail: Root-Cause Dry Eye Care in Mumbai",
+      body: "Dry Eye Disease (DED) is one of the fastest-growing eye conditions in Mumbai — driven by 8–12 hours of daily laptop and smartphone use, air-conditioned offices, rising urban air pollution (AQI), contact lens wear, hormonal changes, and Meibomian Gland Dysfunction (MGD).\n\nOver 80% of chronic dry eye cases are **evaporative dry eye** caused by blocked oil-producing Meibomian glands in the eyelids. Standard over-the-counter artificial tears only dilute the surface for 15–20 minutes without unclogging those glands. At iSight Eye Care & Surgery in [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar), Dr. Nikhil Nasta uses root-cause diagnostics and targeted therapies — including **Intense Pulsed Light (IPL)** and **Morpheus periorbital rejuvenation** — to restore a stable, healthy tear film.",
     },
     {
-      heading: "Understanding Dry Eye Disease",
-      body: "Dry eye is a chronic condition affecting tear production and quality. We treat various types:",
+      heading: "Common Symptoms of Dry Eye Disease",
+      body: "Surprisingly, persistent watering is often a reflex sign of underlying dry eye. Book a dedicated dry eye workup if you experience:",
       list: [
-        "Aqueous Deficient Dry Eye",
-        "Evaporative Dry Eye",
-        "Mixed Type Dry Eye",
-        "Meibomian Gland Dysfunction",
-        "Contact Lens-Related Dry Eye",
+        "Burning, stinging, or gritty 'sand in the eyes' sensation — especially by late afternoon",
+        "Fluctuating or momentarily blurry vision that clears briefly after blinking",
+        "Redness, eye fatigue, and heavy eyelids after computer or mobile use",
+        "Excessive reflex tearing in wind, AC, or bright sunlight",
+        "Intolerance to contact lenses or discomfort after waking up",
       ],
     },
     {
-      heading: "Common Symptoms",
+      heading: "Advanced Dry Eye Diagnostics at iSight Eye Care",
+      body: "Effective treatment starts with identifying whether your dry eye is aqueous-deficient, evaporative (MGD), inflammatory, or mixed:",
       list: [
-        "Eye irritation and burning",
-        "Grittiness or foreign body sensation",
-        "Blurred or fluctuating vision",
-        "Light sensitivity",
-        "Eye fatigue",
-        "Excessive tearing",
-        "Redness",
-        "Contact lens intolerance",
+        "Tear Break-Up Time (TBUT) — measures how quickly your tear film evaporates between blinks",
+        "Meibomian Gland Evaluation & Expression — checks oil gland patency, blockages, and lid-margin inflammation (blepharitis)",
+        "Schirmer's Tear Volume Test — quantifies baseline aqueous tear production",
+        "Ocular Surface Staining (Fluorescein / Lissamine Green) — detects microscopic corneal dryness or epithelial stress",
+        "Pre-Surgical Tear Optimization — essential before [LASIK](/lasik-surgery-mumbai) or [Cataract Surgery](/cataract-surgery-mumbai) to ensure crisp visual measurements",
       ],
     },
     {
-      heading: "Advanced Diagnostic Technology",
+      heading: "Comparing Modern Dry Eye Treatments in Mumbai",
+      body: "Dr. Nikhil Nasta builds a stepped treatment protocol tailored to your severity and lifestyle:",
+      table: {
+        headers: ["Treatment Modality", "How It Works", "Best For", "Typical Mumbai Range"],
+        rows: [
+          ["Preservative-Free Lubricants & Lipid Gels", "Replenishes moisture and stabilizes the surface lipid layer", "Mild screen-related or seasonal dryness", "₹400 – ₹1,200 / month"],
+          ["Anti-Inflammatory Drops (Cyclosporine / Lifitegrast)", "Calms chronic ocular surface inflammation and boosts natural tear output", "Moderate-to-severe aqueous or autoimmune dry eye", "Prescription protocol (3–6 months)"],
+          ["Intense Pulsed Light (IPL) Therapy", "Gentle light pulses melt hardened Meibomian oils, reduce lid telangiectasia & calm Demodex/inflammation", "Evaporative dry eye & chronic MGD not responding to drops", "₹6,000 – ₹12,000 / session (3–4 sessions)"],
+          ["Thermal Gland Expression & Lid Hygiene", "Clears inspissated oil plugs and treats anterior/posterior blepharitis", "Blocked Meibomian glands & recurrent styes/chalazia", "₹2,500 – ₹5,000 / session"],
+          ["Punctal Plugs", "Microscopic biocompatible plugs retain your own natural tears longer", "Severe tear deficiency", "₹4,000 – ₹8,000 / eye"],
+        ],
+      },
+    },
+    {
+      heading: "IPL & Periorbital Therapy for Chronic Dry Eye",
+      body: "Intense Pulsed Light (IPL) therapy is a non-invasive, 15-minute outpatient procedure performed across the lower eyelids and cheek area with protective eye shields. Over 3–4 sessions spaced 2–4 weeks apart, IPL gently warms blocked Meibomian glands, closes abnormal inflammatory micro-vessels along the lid margin, and restores healthy lipid secretion — giving patients months of lasting comfort and drastically reducing dependence on eye drops. Read our deep dive on [IPL & Morpheus for Dry Eye Treatment in Mumbai](/post/ipl-and-morpheus-for-dry-eye-treatment-restoring-comfort-and-clarity-at-i-sight-eye-care-mumbai).",
+    },
+    {
+      heading: "Daily Habits to Protect Your Eyes in Mumbai",
+      body: "Alongside in-clinic care, simple daily adjustments protect your tear film:",
       list: [
-        "State of the Art Dry Eye analysis",
-        "Tear Film Analysis",
-        "Meibography",
-        "TBUT Assessment",
-        "Schirmer Testing",
-        "Digital Imaging",
-        "Corneal Topography",
+        "Follow the 20-20-20 rule during laptop work and practice deliberate full blinking",
+        "Avoid direct AC vents blowing onto your face in cars and offices",
+        "Use warm compresses (5–10 minutes) followed by gentle lid hygiene if advised for MGD",
+        "Increase Omega-3 fatty acids (flaxseed, walnuts, fish oil) and stay well hydrated",
+        "Avoid steroid or whitening eye drops without an ophthalmologist's prescription",
       ],
     },
     {
-      heading: "Comprehensive Treatment Options",
-      body:
-        "First-Line Treatments: Artificial tears, heating eye mask, lid hygiene, nutritional supplements, environmental modifications, lifestyle changes.\n\nAdvanced Therapies: Punctal plugs, meibomian gland expression, IPL (Intense Pulsed Light), FORMA, LipiFlow treatment, autologous serum drops, therapeutic contact lenses.\n\nMedical Management: Anti-inflammatory drops, prescription medications, specialized eye drops, therapeutic ointments.",
+      heading: "Why Choose iSight Eye Care for Dry Eye in Mumbai?",
+      body: "Whether you are a Bandra/Khar IT professional struggling with screen fatigue or a patient preparing for refractive or cataract surgery, Dr. Nikhil Nasta provides structured, evidence-based dry eye care at both our [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar) centres.",
+      list: WHY_CHOOSE,
     },
-    {
-      heading: "Benefits of Treatment",
-      list: [
-        "Symptom relief",
-        "Improved comfort",
-        "Better vision quality",
-        "Enhanced tear production",
-        "Reduced inflammation",
-        "Long-term management",
-        "Improved quality of life",
-      ],
-    },
-    {
-      heading: "The Treatment Process",
-      body:
-        "Initial Assessment: Comprehensive eye examination, tear film evaluation, gland inspection, symptom assessment, treatment planning, patient education.\n\nOngoing Management: Customized therapy plan, step-wise approach, regular monitoring, treatment adjustments, progress tracking.\n\nLong-term Care: Ongoing care, preventive measures, lifestyle modifications, regular check-ups, treatment optimization.",
-    },
-    {
-      heading: "Recovery Guidelines",
-      list: [
-        "Gradual symptom improvement",
-        "Better eye comfort",
-        "Improved vision stability",
-        "Enhanced quality of life",
-        "Long-term benefits",
-        "High satisfaction rates",
-      ],
-    },
-    { heading: "Why Choose I-Sight Eye Care?", list: WHY_CHOOSE },
   ],
   faqs: [
-    { q: "What is dry eye disease?", a: "Dry eye occurs when the eyes don't produce enough tears or when tears evaporate too quickly, causing irritation, redness, and blurry vision." },
-    { q: "What are the symptoms of dry eye?", a: "Common signs include burning, stinging, gritty sensation, watery eyes, light sensitivity, and difficulty with screen use." },
-    { q: "What causes dry eye?", a: "Aging, excessive screen time, contact lenses, LASIK history, hormonal changes, certain medications, and autoimmune diseases." },
-    { q: "How is dry eye diagnosed?", a: "Eye specialists use tests like Schirmer's test, tear breakup time, and meibomian gland analysis to confirm diagnosis." },
-    { q: "What treatments are available for dry eye in Mumbai?", a: "Artificial tears, lubricating gels, punctal plugs, anti-inflammatory eye drops, and advanced therapies like IPL or LipiFlow." },
-    { q: "Is dry eye permanent?", a: "It can be chronic, but with proper treatment symptoms can be controlled and quality of life improved." },
-    { q: "Can lifestyle changes help dry eye?", a: "Yes – reducing screen time, using humidifiers, blinking exercises, omega-3 supplements, and staying hydrated." },
-    { q: "Does LASIK cause dry eye?", a: "Yes, temporary dry eye is common after LASIK, but symptoms usually improve with time and treatment." },
-    { q: "What happens if dry eye is left untreated?", a: "It may lead to eye infections, corneal damage, and reduced vision quality." },
-    { q: "Why choose Dr. Nikhil Nasta for dry eye treatment?", a: "Specialized diagnostic tools, advanced therapies, and personalized care at Khar & Dadar clinics." },
+    {
+      q: "Can dry eye cause permanent blurry vision or damage?",
+      a: "Mild dry eye causes temporary fluctuating blur, but severe untreated dry eye can lead to chronic corneal inflammation, surface scratches, and scarring. Early root-cause treatment prevents long-term damage.",
+    },
+    {
+      q: "How many IPL sessions are needed for dry eye relief?",
+      a: "Most patients with Meibomian Gland Dysfunction (MGD) complete an initial series of 3 to 4 IPL sessions spaced 2–4 weeks apart, with noticeable relief often starting after the 2nd session.",
+    },
+    {
+      q: "Why do my eyes water constantly if I have dry eyes?",
+      a: "When the tear film lacks oil and evaporates too fast, the exposed corneal surface gets irritated and triggers emergency 'reflex tears' that are mostly watery and spill out without lubricating the eye.",
+    },
+    {
+      q: "Which eye drops are best for dry eyes in Mumbai?",
+      a: "Preservative-free sodium hyaluronate, carboxymethylcellulose (CMC), or lipid-emulsion drops are safest for frequent use. Avoid redness-remover drops, which worsen rebound dryness.",
+    },
+    {
+      q: "Can I get LASIK if I have dry eyes?",
+      a: "Mild-to-moderate dry eye is first stabilized with targeted MGD/IPL therapy before surgery. Depending on your tear profile, flapless SMILE or EVO ICL may also be recommended as dry-eye-friendly options.",
+    },
+    {
+      q: "How much does dry eye IPL treatment cost in Mumbai?",
+      a: "In Mumbai, IPL dry eye therapy typically ranges from ₹6,000 to ₹12,000 per session depending on whether thermal gland expression and multi-session packages are included.",
+    },
   ],
 };

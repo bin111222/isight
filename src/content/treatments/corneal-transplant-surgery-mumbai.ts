@@ -1,69 +1,73 @@
 import type { PageContent } from "@/types/content";
 import { WHY_CHOOSE } from "./constants";
 
-/** Content extracted from all-in-1-file.txt – Corneal Transplant Surgery */
 export const cornealTransplantSurgeryMumbai: PageContent = {
-  title: "Corneal Transplant Surgery in Mumbai – Restoring Vision with Keratoplasty",
-  description: "Full thickness, DALK, DMEK/DSAEK corneal transplant. Dr. Nikhil Nasta, Mumbai.",
-  subtitle: "Think of it as swapping out a scratched lens for one that's crystal clear.",
+  title: "Corneal Transplant Surgery in Mumbai – DALK, DSEK, DMEK & PKP",
+  description:
+    "Advanced lamellar and full-thickness corneal transplant (keratoplasty — DALK, DSEK, DMEK, PKP) in Mumbai by Dr. Nikhil Nasta at NABH-accredited iSight Eye Care (Khar West & Dadar).",
+  subtitle:
+    "Replacing only the diseased corneal layer whenever possible — restoring clarity with modern partial-thickness keratoplasty in Mumbai.",
   sections: [
     {
-      heading: "Advanced Corneal Transplant Surgery",
-      body: "At I-Sight Eye Care and Surgery, we offer state-of-the-art corneal transplant procedures using the latest surgical techniques. Our experienced team specializes in all types of corneal transplantation, providing personalized care for optimal vision restoration.",
+      heading: "Modern Corneal Transplant (Keratoplasty) in Mumbai",
+      body: "The cornea is the clear, dome-shaped front window of the eye that focuses light onto the retina. When disease, scarring, swelling, or injury turns the cornea cloudy or severely distorted — and glasses, specialty contact lenses, or [Keratoconus C3R](/keratoconus-treatment-mumbai) can no longer restore useful sight — corneal transplant surgery (keratoplasty) replaces the damaged tissue with healthy, eye-bank-screened donor corneal tissue.\n\nAt iSight Eye Care & Surgery in [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar), Mumbai, we prioritize **selective lamellar keratoplasty (DALK, DSEK, DMEK)** whenever clinically possible — replacing only the affected layer rather than the entire cornea, which dramatically reduces rejection risk and speeds visual recovery.",
     },
     {
-      heading: "Types of Corneal Transplants We Offer",
-      body: "Full Thickness Corneal Transplant (PK): Complete cornea replacement, traditional transplant method, suitable for severe corneal damage, full-thickness donor tissue.\n\nPartial Thickness Corneal Transplant (DALK): Front and middle cornea layers replacement, preserves inner corneal layer, reduced rejection risk, faster recovery time.\n\nEndothelial Keratoplasty (DMEK/DSAEK): Inner layer replacement only, minimally invasive, faster visual recovery, lower rejection rates, smaller incision size.",
-    },
-    {
-      heading: "Conditions We Treat",
+      heading: "Conditions Treated with Corneal Transplant",
       list: [
-        "Keratoconus",
-        "Fuchs' Dystrophy",
-        "Corneal Scarring",
-        "Corneal Infections",
-        "Corneal Ulcers",
-        "Failed Previous Transplants",
-        "Corneal Edema",
-        "Traumatic Injuries",
+        "Advanced Keratoconus with central corneal scarring or intolerance to scleral lenses",
+        "Fuchs' Endothelial Corneal Dystrophy causing morning haziness and corneal swelling",
+        "Pseudophakic Bullous Keratopathy (corneal decompensation following prior eye surgery)",
+        "Dense corneal scars from infections (keratitis), chemical burns, or trauma",
+        "Inherited corneal dystrophies and failed previous corneal grafts",
       ],
     },
     {
-      heading: "The Transplant Process",
-      body: "Pre-Surgery Evaluation: Comprehensive corneal examination, advanced corneal imaging, donor tissue matching, medical history review, customized surgical planning.\n\nDuring Surgery: Advanced surgical techniques, precise tissue handling, careful graft positioning, expert suturing when needed, sterile environment.\n\nPost-Surgery Care: Regular follow-up visits, medication management, progress monitoring, vision assessment, long-term care planning.",
+      heading: "Types of Corneal Transplants & Indicative Mumbai Costs",
+      body: "Choosing the right transplant technique depends on which corneal layer is affected (confirmed via Anterior Segment OCT and Pentacam):",
+      table: {
+        headers: ["Procedure Type", "Layers Replaced", "Key Advantage", "Typical Mumbai Cost Range"],
+        rows: [
+          ["DMEK / DSEK (Endothelial Keratoplasty)", "Inner endothelial pump layer only", "No full-thickness stitches, faster healing, very low rejection", "₹85,000 – ₹1,45,000 / eye"],
+          ["DALK (Deep Anterior Lamellar)", "Front 90% stroma; keeps patient's own endothelium", "Eliminates endothelial graft rejection; strong eye integrity", "₹80,000 – ₹1,35,000 / eye"],
+          ["PKP (Penetrating Keratoplasty)", "Full-thickness corneal replacement", "Proven solution for full-thickness scars & complex cases", "₹65,000 – ₹1,15,000 / eye"],
+        ],
+      },
     },
     {
-      heading: "Benefits of Modern Corneal Transplants",
-      list: [
-        "Improved visual outcomes",
-        "Faster recovery times",
-        "Reduced rejection risks",
-        "Better wound healing",
-        "Long-lasting results",
-        "Enhanced quality of life",
-        "Minimized complications",
-      ],
+      heading: "Donor Tissue Safety, Eye Banking & Surgical Process",
+      body: "All donor corneas are sourced exclusively through accredited eye banks in full compliance with Indian medical regulations, undergoing rigorous serological screening and specular microscopy endothelial cell-density checks before surgery.\n\nSurgery is performed under local or general anesthesia inside an NABH-accredited modular OT using a high-magnification surgical microscope. Partial-thickness endothelial transplants (DSEK/DMEK) use a temporary air or gas bubble to hold the graft in place, while DALK and PKP use ultra-fine nylon micro-sutures (thinner than a human hair) that are selectively adjusted or removed over 6–12 months.",
     },
     {
-      heading: "Fun Fact",
-      body: "Corneal Blindness affects so many people and yet is so easily saved with a transplant.",
+      heading: "Recovery, Graft Protection & Long-Term Follow-Up",
+      body: "Visual recovery takes **1–3 months** after DMEK/DSEK and **6–12 months** for full stabilization after DALK/PKP. Long-term steroid eye drops keep the immune system calm and protect the graft. Every corneal transplant patient is taught the **RSVP warning rule** — contact our Mumbai clinic urgently if you ever experience **R**edness, **S**ensitivity to light, **V**ision decrease, or **P**ain, as early rejection episodes are highly reversible when treated promptly.",
     },
     {
-      heading: "You can pledge your eye with us",
-      body: "Just contact our team and we will help you with everything else.",
+      heading: "Why Choose iSight Eye Care for Corneal Transplant in Mumbai?",
+      body: "Dedicated corneal diagnostics (Pentacam, specular microscopy, anterior OCT), accredited eye-bank tissue sourcing, cashless Mediclaim/TPA assistance, and attentive lifelong graft monitoring by Dr. Nikhil Nasta across [Khar West](/eye-clinic-khar-west) and [Dadar East](/eye-clinic-dadar).",
+      list: WHY_CHOOSE,
     },
-    { heading: "Why Choose I-Sight Eye Care?", list: WHY_CHOOSE },
   ],
   faqs: [
-    { q: "What is corneal transplant surgery?", a: "Replacement of the damaged cornea with healthy donor tissue (keratoplasty)." },
-    { q: "Who needs corneal transplantation?", a: "Patients with keratoconus, corneal scarring, infections, thinning, degeneration, or trauma." },
-    { q: "Are there different types of corneal transplants?", a: "Yes – penetrating keratoplasty (full thickness), lamellar keratoplasty (partial thickness), and endothelial keratoplasty (DSEK/DMEK)." },
-    { q: "How long is recovery?", a: "Initial recovery takes weeks, full stabilization may take 6–12 months." },
-    { q: "Is corneal transplant safe?", a: "Yes, modern surgical techniques have high success rates, though rejection and infection risks exist." },
-    { q: "Can corneal transplant restore 20/20 vision?", a: "Many patients regain excellent vision, but outcomes depend on underlying disease and healing." },
-    { q: "How to know if my body rejects the graft?", a: "Redness, pain, sensitivity to light, or sudden vision drop are warning signs – immediate medical care is needed." },
-    { q: "What precautions are required after transplant?", a: "Regular eye drops, follow-up visits, avoiding trauma, and wearing protective glasses." },
-    { q: "How long does a corneal graft last?", a: "On average 10–15 years, though many last much longer with good care." },
-    { q: "Why choose I Sight Eye Care?", a: "Access to donor tissue, advanced surgical microscopes, and expert post-op care at Khar & Dadar." },
+    {
+      q: "What is the cost of corneal transplant surgery in Mumbai?",
+      a: "Corneal transplant costs in Mumbai generally range from ₹65,000 to ₹1,45,000 per eye depending on whether PKP, DALK, DSEK, or DMEK is performed and eye-bank processing charges. Most Mediclaim policies cover medically indicated keratoplasty.",
+    },
+    {
+      q: "What is the success rate of a corneal transplant?",
+      a: "For low-risk indications like keratoconus and Fuchs' dystrophy, modern lamellar corneal transplants (DALK, DMEK, DSEK) achieve 85%–95%+ long-term graft clarity.",
+    },
+    {
+      q: "How long does it take to see clearly after a corneal transplant?",
+      a: "Endothelial transplants (DMEK/DSEK) often yield functional clarity within 4–12 weeks, whereas full-thickness (PKP) and DALK grafts continue sharpening over 6–12 months as sutures settle.",
+    },
+    {
+      q: "Will I need glasses or contact lenses after a corneal transplant?",
+      a: "Many patients achieve good vision with light spectacles after healing, while some with residual astigmatism benefit from customized glasses or specialty contact lenses.",
+    },
+    {
+      q: "How long do I have to use eye drops after surgery?",
+      a: "Antibiotic drops are used for a few weeks, while low-dose anti-rejection steroid eye drops are typically tapered gradually over 12+ months (and sometimes continued once daily long-term).",
+    },
   ],
 };
