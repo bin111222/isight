@@ -227,6 +227,16 @@ import p_eyeball_hurts_causes from "./eyeball-hurts-causes";
 import p_motiyabind_meaning_in_english from "./motiyabind-meaning-in-english";
 import p_contact_lens_side_effects from "./contact-lens-side-effects";
 import p_pterygium_surgery_cost_mumbai from "./pterygium-surgery-cost-mumbai";
+import p_stye_vs_chalazion_eyelid_lump_treatment from "./stye-vs-chalazion-eyelid-lump-treatment";
+import p_anti_vegf_retinal_injection_cost_pain_mumbai from "./anti-vegf-retinal-injection-cost-pain-mumbai";
+import p_kala_motia_glaucoma_eye_pressure_guide from "./kala-motia-glaucoma-eye-pressure-guide";
+import p_c3r_corneal_cross_linking_keratoconus_cost_mumbai from "./c3r-corneal-cross-linking-keratoconus-cost-mumbai";
+import p_mumbai_winter_smog_aqi_burning_dry_eyes from "./mumbai-winter-smog-aqi-burning-dry-eyes";
+import p_toric_iol_cataract_surgery_astigmatism_mumbai from "./toric-iol-cataract-surgery-astigmatism-mumbai";
+import p_retinal_detachment_symptoms_surgery_cost_mumbai from "./retinal-detachment-symptoms-surgery-cost-mumbai";
+import p_conjunctivitis_eye_flu_drops_recovery_mumbai from "./conjunctivitis-eye-flu-drops-recovery-mumbai";
+import p_droopy_eyelid_ptosis_vs_blepharoplasty_mumbai from "./droopy-eyelid-ptosis-vs-blepharoplasty-mumbai";
+import p_lazy_eye_amblyopia_treatment_children_adults from "./lazy-eye-amblyopia-treatment-children-adults";
 
 const POSTS: Record<string, BlogPost> = {
   "advantages-edof-iol-mumbai": p_advantages_edof_iol_mumbai,
@@ -453,6 +463,16 @@ const POSTS: Record<string, BlogPost> = {
   "motiyabind-meaning-in-english": p_motiyabind_meaning_in_english,
   "contact-lens-side-effects": p_contact_lens_side_effects,
   "pterygium-surgery-cost-mumbai": p_pterygium_surgery_cost_mumbai,
+  "stye-vs-chalazion-eyelid-lump-treatment": p_stye_vs_chalazion_eyelid_lump_treatment,
+  "anti-vegf-retinal-injection-cost-pain-mumbai": p_anti_vegf_retinal_injection_cost_pain_mumbai,
+  "kala-motia-glaucoma-eye-pressure-guide": p_kala_motia_glaucoma_eye_pressure_guide,
+  "c3r-corneal-cross-linking-keratoconus-cost-mumbai": p_c3r_corneal_cross_linking_keratoconus_cost_mumbai,
+  "mumbai-winter-smog-aqi-burning-dry-eyes": p_mumbai_winter_smog_aqi_burning_dry_eyes,
+  "toric-iol-cataract-surgery-astigmatism-mumbai": p_toric_iol_cataract_surgery_astigmatism_mumbai,
+  "retinal-detachment-symptoms-surgery-cost-mumbai": p_retinal_detachment_symptoms_surgery_cost_mumbai,
+  "conjunctivitis-eye-flu-drops-recovery-mumbai": p_conjunctivitis_eye_flu_drops_recovery_mumbai,
+  "droopy-eyelid-ptosis-vs-blepharoplasty-mumbai": p_droopy_eyelid_ptosis_vs_blepharoplasty_mumbai,
+  "lazy-eye-amblyopia-treatment-children-adults": p_lazy_eye_amblyopia_treatment_children_adults,
 };
 
 export default POSTS;

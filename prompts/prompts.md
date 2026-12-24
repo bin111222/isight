@@ -1566,3 +1566,20 @@ Blogs 96–105. Image prompts for the November posts. The same object is saved a
   ]
 }
 ```
+
+---
+
+## December 2026 Money-Keyword & Patient-Question Blogs (JSON)
+
+Blogs 106–115. Image prompts for the December posts are saved as valid JSON at `prompts/december-2026-blog-prompts.json`.
+
+- **106** (`2026-12-03`): `stye-vs-chalazion-eyelid-lump-treatment` — Primary keyword: `stye vs chalazion` / `chalazion surgery cost mumbai`
+- **107** (`2026-12-06`): `anti-vegf-retinal-injection-cost-pain-mumbai` — Primary keyword: `anti vegf injection cost mumbai` / `eye injection for diabetic retinopathy`
+- **108** (`2026-12-09`): `kala-motia-glaucoma-eye-pressure-guide` — Primary keyword: `kala motia` / `normal eye pressure range` / `slt laser glaucoma`
+- **109** (`2026-12-12`): `c3r-corneal-cross-linking-keratoconus-cost-mumbai` — Primary keyword: `c3r eye surgery cost mumbai` / `corneal cross linking recovery`
+- **110** (`2026-12-15`): `mumbai-winter-smog-aqi-burning-dry-eyes` — Primary keyword: `air pollution burning eyes mumbai` / `smog dry eyes drops`
+- **111** (`2026-12-18`): `toric-iol-cataract-surgery-astigmatism-mumbai` — Primary keyword: `toric iol cost mumbai` / `cataract surgery astigmatism`
+- **112** (`2026-12-21`): `retinal-detachment-symptoms-surgery-cost-mumbai` — Primary keyword: `retinal detachment surgery cost mumbai` / `parda khisakna`
+- **113** (`2026-12-24`): `conjunctivitis-eye-flu-drops-recovery-mumbai` — Primary keyword: `eye flu treatment drops` / `conjunctivitis recovery time`
+- **114** (`2026-12-27`): `droopy-eyelid-ptosis-vs-blepharoplasty-mumbai` — Primary keyword: `droopy eyelid surgery mumbai` / `ptosis vs blepharoplasty`
+- **115** (`2026-12-30`): `lazy-eye-amblyopia-treatment-children-adults` — Primary keyword: `lazy eye treatment india` / `amblyopia treatment adults`

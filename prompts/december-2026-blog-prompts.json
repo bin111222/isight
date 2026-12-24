@@ -1,0 +1,102 @@
+[
+  {
+    "image_number": 106,
+    "filename": "stye-vs-chalazion-eyelid-lump-treatment.webp",
+    "title": "Stye vs Chalazion: Eyelid Lump Treatment",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Calm clinical ophthalmology editorial, photorealistic",
+    "prompt": "Create a photorealistic editorial portrait of an Indian adult in a bright, modern Mumbai home bathroom morning light holding a clean folded warm white cotton washcloth gently near one closed eyelid as a soothing warm compress. Keep the mood calm, hygienic, and reassuring with soft natural daylight and shallow depth of field. Clean architectural tiles, no clutter, no readable text or brand labels. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Squeezing eyelid, finger pressing eyeball, pus, graphic swelling, open wound, severe red eye, dirty cloth, medicine bottles with readable text, logo, watermark, distorted face, malformed hands, extra fingers"
+  },
+  {
+    "image_number": 107,
+    "filename": "anti-vegf-retinal-injection-cost-pain-mumbai.webp",
+    "title": "Anti-VEGF Retinal Injection in Mumbai",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Premium clinical diagnostic ophthalmology editorial, photorealistic",
+    "prompt": "Create a photorealistic scene inside a spotless modern Mumbai ophthalmology diagnostic suite. An Indian ophthalmologist in a crisp white coat reviews an abstract cross-sectional retinal OCT scan displayed softly out of focus on a sleek monitor with a dignified older Indian patient seated calmly beside them. Cool clinical navy and soft daylight tones, reassuring medical atmosphere, completely unreadable screen UI. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Needle near eye, syringe close-up, blood, graphic eye surgery, frightened patient, readable medical monitor text, drug brand names, logos, watermarks, distorted faces, malformed hands, extra fingers"
+  },
+  {
+    "image_number": 108,
+    "filename": "kala-motia-glaucoma-eye-pressure-guide.webp",
+    "title": "Kala Motia (Glaucoma) & Eye Pressure Check",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Premium ophthalmology examination editorial, photorealistic",
+    "prompt": "Create a photorealistic editorial scene in a bright modern Mumbai eye clinic showing an Indian senior citizen resting their chin calmly at a slit-lamp microscope while an Indian ophthalmologist conducts a gentle eye-pressure examination with a soft cool blue diagnostic glow reflected subtly on the instrument. Calm, dignified, trustworthy clinical mood with generous negative space and soft window light. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Eye pain, distressed senior, blood, red eye, surgical tools, readable numbers, readable charts, clinic logos, brand names, watermarks, distorted equipment, malformed hands, extra fingers"
+  },
+  {
+    "image_number": 109,
+    "filename": "c3r-corneal-cross-linking-keratoconus-cost-mumbai.webp",
+    "title": "C3R Corneal Cross-Linking for Keratoconus",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "High-precision corneal clinic editorial, photorealistic",
+    "prompt": "Create a refined photorealistic ophthalmology clinic photograph featuring an Indian ophthalmologist discussing corneal curvature with a young Indian adult in their early 20s, with a softly blurred modern corneal topography monitor displaying an abstract glowing teal and amber elevation ring map in the background. Clean navy and silver clinical palette, reassuring and modern aesthetic, zero readable text. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Graphic surgery, scalpel, eye rubbing, red irritated eye, readable monitor numbers, brand logos, watermarks, distressed patient, sci-fi laser beams shooting into eye, distorted face, extra fingers"
+  },
+  {
+    "image_number": 110,
+    "filename": "mumbai-winter-smog-aqi-burning-dry-eyes.webp",
+    "title": "Mumbai December Smog and Burning Dry Eyes",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Cinematic Mumbai urban health editorial, photorealistic",
+    "prompt": "Create a photorealistic late-afternoon lifestyle portrait of a young Indian commuter standing on a modern Mumbai balcony or sea-facing promenade wearing sleek protective sunglasses against a soft hazy winter Mumbai skyline in golden-grey smog light. Calm, editorial composition communicating urban air-quality eye protection without drama, shallow depth of field, natural Indian skin tones. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Extreme coughing, gas mask, eye rubbing, bright red bloodshot eyes, brand logos on sunglasses, readable billboards, dirty exaggerated haze, distorted face, watermark, extra fingers"
+  },
+  {
+    "image_number": 111,
+    "filename": "toric-iol-cataract-surgery-astigmatism-mumbai.webp",
+    "title": "Toric IOL Cataract Surgery for Astigmatism",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Precision ophthalmic still life and consultation, photorealistic",
+    "prompt": "Create a refined clinical still life on a spotless navy-and-white ophthalmology consultation desk featuring a crystal-clear translucent intraocular lens model resting neatly on a minimalist glass display stand beside a pair of folded classic eyeglasses, with softly blurred diagnostic equipment in cool clinic daylight behind. Elegant, high-trust medical photography with generous negative space and crisp optical reflections. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Surgical blood, tweezers in eye, brand names on lens box, readable prescription text, cluttered desk, harsh neon lighting, watermark, logo, distorted eyeglasses"
+  },
+  {
+    "image_number": 112,
+    "filename": "retinal-detachment-symptoms-surgery-cost-mumbai.webp",
+    "title": "Retinal Detachment Emergency Care",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Urgent yet composed clinical ophthalmology editorial, photorealistic",
+    "prompt": "Create a photorealistic editorial scene in a calm, high-precision Mumbai retina clinic during evening hours: an Indian retina specialist examines an adult patient seated attentively at a modern retinal imaging unit, warm clinical interior lighting contrasted against softly blurred Mumbai city twilight through glass blinds. Serious, competent, trustworthy atmosphere. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Blood, surgical gore, panicked patient, dark horror mood, simulated black curtain overlay graphic, readable monitor text, logos, watermarks, distorted faces, malformed hands, extra fingers"
+  },
+  {
+    "image_number": 113,
+    "filename": "conjunctivitis-eye-flu-drops-recovery-mumbai.webp",
+    "title": "Eye Flu (Conjunctivitis) Care and Safe Drops",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Clean medical hygiene still life, photorealistic",
+    "prompt": "Create a clean, reassuring photorealistic still life on a bright marble table: a few unbranded single-use preservative-free lubricating eye drop vials arranged neatly beside a freshly folded crisp white cotton towel and a pair of clean dark sunglasses in soft morning Mumbai window light. Minimalist, hygienic, trustworthy editorial aesthetic with zero readable labels. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Infected red eye close-up, pus, yellow discharge, branded pharmacy bottles, readable label text, cluttered bathroom, dirty towel, logos, watermarks"
+  },
+  {
+    "image_number": 114,
+    "filename": "droopy-eyelid-ptosis-vs-blepharoplasty-mumbai.webp",
+    "title": "Droopy Eyelid (Ptosis) vs Blepharoplasty",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Refined ophthalmic aesthetics portrait, photorealistic",
+    "prompt": "Create a refined photorealistic editorial portrait of a poised Indian woman in her late 40s with naturally rested, symmetrical bright eyes sitting in a sunlit minimalist Mumbai oculoplastic consultation suite with soft clinical navy and warm oak accents blurred behind her. Authentic natural skin texture, calm confident expression, soft diffused daylight, zero surgical markings or overlays. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Surgical ink marks on face, stitches, bruising, swelling, before-and-after split screen, over-retouched plastic skin, heavy makeup, readable text, logo, watermark, distorted eyes"
+  },
+  {
+    "image_number": 115,
+    "filename": "lazy-eye-amblyopia-treatment-children-adults.webp",
+    "title": "Lazy Eye (Amblyopia) Treatment in Children",
+    "aspect_ratio": "21:9",
+    "resolution": "8K",
+    "style": "Warm pediatric ophthalmology editorial, photorealistic",
+    "prompt": "Create a warm, reassuring photorealistic editorial scene in a sunlit modern Mumbai home or pediatric eye clinic: a cheerful 6-year-old Indian child wearing lightweight prescription eyeglasses and a neat skin-friendly eye patch over one eye happily drawing with coloured pencils at a clean wooden table while an attentive Indian mother smiles nearby. Natural daylight, authentic Indian family feel, shallow depth of field, zero readable text. Photorealistic, 8K, ultra-wide 21:9.",
+    "negative_prompt": "Crying child, distressed parent, pirate costume patch, medical needles, clinic clutter, readable books or text, logos, watermarks, distorted faces, malformed hands, extra fingers"
+  }
+]

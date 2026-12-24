@@ -14,7 +14,7 @@ Edit a sentence here if the wording should change. The live blogs read from this
 
 **How the name is linked:** In the pull quote, and in the byline, **Dr. Nikhil Nasta** links to the about page: [/isight-eye-care-doctors](/isight-eye-care-doctors).
 
-**Count:** 241 blogs, 241 quotes.
+**Count:** 251 blogs, 251 quotes.
 
 ---
 
@@ -1943,6 +1943,86 @@ Edit a sentence here if the wording should change. The live blogs read from this
 `/post/pterygium-surgery-cost-mumbai`
 
 > Drops can quiet a pterygium. They will not remove the tissue growing onto the cornea. If it is blurring your vision or inflaming over and over, I’ll talk you through removal with a graft, the recovery, and what recurrence actually depends on.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 242. Stye vs Chalazion: Why You Have a Lump on Your Eyelid (and When It Needs Removal)
+
+`/post/stye-vs-chalazion-eyelid-lump-treatment`
+
+> Warm compresses clear far more eyelid bumps than people expect—as long as you don’t squeeze them. If a firm, painless lump is still sitting there after a month, I can examine the inside of the lid and talk you through a quick scar-free drainage.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 243. Eye Injection for Retina (Anti-VEGF): Does It Hurt, How Many Doses, and Mumbai Cost?
+
+`/post/anti-vegf-retinal-injection-cost-pain-mumbai`
+
+> Almost every patient walks into their first eye injection nervous and walks out saying, ‘That’s it?’ I give these in a sterile modular OT with thorough numbing drops, and your Macular OCT scan—not guesswork—decides how far apart we can stretch future doses.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 244. Kala Motia (Glaucoma) & Normal Eye Pressure: What Your IOP Number Actually Means
+
+`/post/kala-motia-glaucoma-eye-pressure-guide`
+
+> A single eye-pressure reading of 18 mmHg doesn’t automatically clear you of kala motia. I look at your optic nerve, corneal thickness, drainage angle, and OCT together—and if drops are hard to stick with, painless SLT laser is often worth discussing.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 245. C3R Eye Surgery for Keratoconus: Cost in Mumbai, Recovery, and Can It Stop Power Rise?
+
+`/post/c3r-corneal-cross-linking-keratoconus-cost-mumbai`
+
+> When I recommend C3R, I’m honest upfront: it isn’t LASIK to throw away glasses, it’s reinforcement to freeze your cornea before it thins further. Catching keratoconus early—and stopping eye rubbing—is what saves you from a corneal transplant later.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 246. Why Mumbai’s December Smog Makes Your Eyes Burn (and Which Drops Actually Help)
+
+`/post/mumbai-winter-smog-aqi-burning-dry-eyes`
+
+> Every December in Mumbai, I see more patients hurt by chemist redness-whitening and steroid drops than by the smog itself. Stick to preservative-free lubricants to flush dust, and let me check your tear glands and cornea if the burn lasts beyond a couple of days.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 247. Can Cataract Surgery Fix Cylindrical Power? Toric IOLs Explained for Mumbai Patients
+
+`/post/toric-iol-cataract-surgery-astigmatism-mumbai`
+
+> If you’ve worn cylindrical glasses for years and want crisp distance vision after cataract surgery, a Toric IOL is often the smartest upgrade to discuss. I check your corneal Pentacam first—because below 0.75D of cylinder, I’ll tell you honestly that you don’t need to pay extra for it.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 248. Retinal Detachment: Emergency Warning Signs, Vitrectomy Recovery, and Mumbai Cost
+
+`/post/retinal-detachment-symptoms-surgery-cost-mumbai`
+
+> Retinal detachment doesn’t hurt and doesn’t make your eye red—that’s why people wait too long. If you suddenly see flashes, a shower of new floaters, or a grey curtain creeping in from the side, treat it as a same-day visit so we can protect your central vision.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 249. Eye Flu (Conjunctivitis): How Long It Lasts, Safe Drops, and When It Is Not Simple Pink Eye
+
+`/post/conjunctivitis-eye-flu-drops-recovery-mumbai`
+
+> Looking into someone’s eyes doesn’t spread eye flu—touching watery eyes and shared surfaces does. Plain lubricants and hygiene carry most viral cases through, while pain, light sensitivity, blurred vision, or contact-lens wear means I need to examine your cornea the same day.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 250. Droopy Eyelid (Ptosis) vs Hooded Lids: Which Surgery Do You Need — and What Does It Cost?
+
+`/post/droopy-eyelid-ptosis-vs-blepharoplasty-mumbai`
+
+> Before we ever talk about eyelid surgery, I measure whether the problem is loose skin or a stretched lifting muscle. Fixing the right structure—while checking your tear film and blink closure—gives you brighter, rested eyes without leaving them dry or overdone.
+
+· [Dr. Nikhil Nasta](/isight-eye-care-doctors)
+
+## 251. Lazy Eye (Amblyopia): Can It Be Cured Without Surgery, and Is It Too Late After Age 8?
+
+`/post/lazy-eye-amblyopia-treatment-children-adults`
+
+> Children with lazy eye rarely complain because their strong eye does all the work effortlessly. A simple check of each eye separately by age three or four catches hidden power differences early, when glasses and a couple of hours of patching work wonders—no surgery needed.
 
 · [Dr. Nikhil Nasta](/isight-eye-care-doctors)
 
